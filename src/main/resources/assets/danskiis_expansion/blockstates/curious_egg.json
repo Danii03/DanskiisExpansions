@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,waterlogged=false": {
+      "model": "danskiis_expansion:block/curious_egg"
+    },
+    "facing=north,waterlogged=true": {
+      "model": "danskiis_expansion:block/curious_egg"
+    },
+    "facing=east,waterlogged=false": {
+      "model": "danskiis_expansion:block/curious_egg",
+      "y": 90
+    },
+    "facing=east,waterlogged=true": {
+      "model": "danskiis_expansion:block/curious_egg",
+      "y": 90
+    },
+    "facing=south,waterlogged=false": {
+      "model": "danskiis_expansion:block/curious_egg",
+      "y": 180
+    },
+    "facing=south,waterlogged=true": {
+      "model": "danskiis_expansion:block/curious_egg",
+      "y": 180
+    },
+    "facing=west,waterlogged=false": {
+      "model": "danskiis_expansion:block/curious_egg",
+      "y": 270
+    },
+    "facing=west,waterlogged=true": {
+      "model": "danskiis_expansion:block/curious_egg",
+      "y": 270
+    }
+  }
+}

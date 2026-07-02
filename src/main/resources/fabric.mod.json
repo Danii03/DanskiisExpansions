@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "danskiis_expansion",
+  "version": "${version}",
+  "name": "Danskiis Expansion",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/danskiis_expansion/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.danskii.danskiis_expansion.client.Danskiis_expansionDataGenerator"
+    ],
+    "client": [
+      "net.danskii.danskiis_expansion.client.Danskiis_expansionClient"
+    ],
+    "main": [
+      "net.danskii.danskiis_expansion.Danskiis_expansion"
+    ]
+  },
+  "mixins": [
+    "danskiis_expansion.mixins.json",
+    {
+      "config": "danskiis_expansion.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

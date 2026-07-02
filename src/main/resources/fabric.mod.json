@@ -11,13 +11,13 @@
   "environment": "*",
   "entrypoints": {
     "fabric-datagen": [
-      "net.danskii.danskiis_expansion.client.Danskiis_expansionDataGenerator"
+      "net.danskii.danskiis_expansion.datagen.DanskiisExpansionDataGenerator"
     ],
     "client": [
-      "net.danskii.danskiis_expansion.client.Danskiis_expansionClient"
+      "net.danskii.danskiis_expansion.client.DanskiisExpansionClient"
     ],
     "main": [
-      "net.danskii.danskiis_expansion.Danskiis_expansion"
+      "net.danskii.danskiis_expansion.DanskiisExpansion"
     ]
   },
   "mixins": [
